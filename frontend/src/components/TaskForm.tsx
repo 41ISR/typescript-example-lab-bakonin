@@ -1,8 +1,8 @@
-import type { FormEvent } from "react";
+import type { ChangeEvent, FormEvent } from "react";
 import type { ITaskForm } from "../App";
 
-interface ITaskFormProps extends ITaskForm {
-    handleFormChange: () => void
+export interface ITaskFormProps extends ITaskForm {
+    handleFormChange: (e: ChangeEvent<HTMLInputElement | HTMLSelectElement>) => void
     handleSubmit: (e: FormEvent<HTMLFormElement>) => void
  }
 

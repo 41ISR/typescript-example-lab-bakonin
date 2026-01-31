@@ -21,7 +21,10 @@ export const TaskCard = ({ id, title, status, handleDelete, handleChange }: ITas
         //     <div className="amount">{amount}</div>
         // </div>
         <li className="todo-item">
-            <input checked={status} onChange={() => handleChange(id)} type="checkbox" className="todo-checkbox"/>
+            <input checked={status} 
+            onChange={() => handleChange(id)} 
+            type="checkbox" 
+            className="todo-checkbox"/>
             <span className="todo-text">
                 {title}
             </span>
